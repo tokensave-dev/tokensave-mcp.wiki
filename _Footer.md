@@ -1,0 +1,1 @@
+This wiki is generated from [`docs/wiki`](https://github.com/tokensave-dev/tokensave-mcp/tree/main/docs/wiki) at commit [`7b1e86afa400`](https://github.com/tokensave-dev/tokensave-mcp/commit/7b1e86afa400be63c02442c880680f8b1dcfd9fc). Edit the files there in a pull request; direct wiki edits are overwritten.
